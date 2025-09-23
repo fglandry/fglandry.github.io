@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2010-10-01-paper-title-number-2
 #excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
 date: 2025-08-27
-venue: 'Submitted to IEEE Transactions on Intelligent Vehicles'
+venue: 'Submitted to: IEEE Transactions on Intelligent Vehicles'
 #slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
 #paperurl: 'https://arxiv.org/abs/2508.19866'
 citation: 'F. G. Landry and M. A. Akhloufi, “Trajfusionnet: Pedestrian crossing intention prediction via fusion of sequential and visual trajectory representations,” arXiv preprint arXiv:2508.19866, 2025.'
