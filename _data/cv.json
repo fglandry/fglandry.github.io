@@ -1,10 +1,10 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
+    "name": "François Landry",
     "email": "none@example.org",
     "phone": "",
     "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "summary": "Currently employed at Red Brick University. Research in machine learning and computer vision with applications in autonomous driving and intelligent transportation",
     "location": {
       "address": "",
       "postalCode": "",
